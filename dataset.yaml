@@ -1,0 +1,8 @@
+path: \\?\C:\Users\ADMIN\Downloads\imgs
+train: images/train
+val: images/val
+test:
+
+names:
+    0: omr_sheet
+    1: answer_bubbles
